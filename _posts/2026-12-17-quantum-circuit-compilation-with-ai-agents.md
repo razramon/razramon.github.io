@@ -60,7 +60,7 @@ From December 14 the loop switched to big bets. Each had a pre-registered stop l
 
 ## The knowledge graph
 
-![The research knowledge graph: the dead ends](/assets/img/vqcc/knowledge_graph.png)
+[![The research knowledge graph: the dead ends](/assets/img/vqcc/knowledge_graph.png)](/assets/vqcc/knowledge-graph.html)
 
 The [interactive graph](/assets/vqcc/knowledge-graph.html) shows the dead ends: 453 nodes of tested ideas and experiments that did not work, each with the numbers that killed it. Untested ideas are left out, and so are our wins and our methods until the competition ends; I'll publish the full graph after January 20. Click a node to see its numbers and what it connects to; double-click to focus on its neighbourhood.
 
